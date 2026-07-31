@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Checkout - Bootstrap</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+    <div class="container text-center">
+        <h1 class="text-white d-inline me-3">Checkout</h1>
+        <span class="badge bg-dark rounded-pill px-3 py-2">3 ITEMS</span>
+    </div>
+</header>
+
+<main class="container">
+
+    <div class="card shadow rounded-4">
+
+        <div class="row">
+
+            <section class="col-lg-6 bg-light p-5">
+
+                <div class="d-flex mb-4">
+                    <img src="images/Gold.png" alt="iPhone 12 Pro" class="product-img img-thumbnail me-3">
+
+                    <div class="flex-grow-1">
+
+                        <div class="d-flex justify-content-between">
+                            <div>
+                                <h5>iPhone 12 Pro</h5>
+                                <p class="text-secondary">Golden</p>
+                            </div>
+
+                            <strong>$999.00</strong>
+                        </div>
+
+                        <div class="d-flex justify-content-between">
+                            <span>x 1</span>
+                            <button class="btn btn-sm">✕</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="d-flex mb-4">
+                    <img src="images/Apple-watch.png" alt="Apple Watch" class="product-img img-thumbnail me-3">
+
+                    <div class="flex-grow-1">
+
+                        <div class="d-flex justify-content-between">
+                            <div>
+                                <h5>Apple Watch</h5>
+                                <p class="text-secondary">Blue</p>
+                            </div>
+
+                            <strong>$399.00</strong>
+                        </div>
+
+                        <div class="d-flex justify-content-between">
+                            <span>x 1</span>
+                            <button class="btn btn-sm">✕</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="d-flex mb-5">
+                    <img src="images/iMac.png" alt="iMac" class="product-img img-thumbnail me-3">
+
+                    <div class="flex-grow-1">
+
+                        <div class="d-flex justify-content-between">
+                            <div>
+                                <h5>iMac</h5>
+                                <p class="text-secondary">Green</p>
+                            </div>
+
+                            <strong>$1199.00</strong>
+                        </div>
+
+                        <div class="d-flex justify-content-between">
+                            <span>x 1</span>
+                            <button class="btn btn-sm">✕</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="input-group mb-4">
+                    <input type="text" class="form-control" placeholder="Coupon Code">
+                    <button class="btn btn-dark">Apply Coupon</button>
+                </div>
+
+                <hr>
+
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Sub Total</span>
+                    <strong>$2597.00</strong>
+                </div>
+
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Tax</span>
+                    <strong>$623.28</strong>
+                </div>
+
+                <div class="d-flex justify-content-between fw-bold fs-5">
+                    <span>Total</span>
+                    <span>$3220.28</span>
+                </div>
+
+            </section>
+
+            <section class="col-lg-6 p-5">
+
+                <h3 class="mb-4">Contact Information</h3>
+
+                <form>
+
+                    <div class="mb-3">
+                        <label class="form-label">First & Last Name</label>
+                        <input type="text" class="form-control" placeholder="Enter first & last name">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-control" placeholder="Enter email address">
+                    </div>
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Country</label>
+
+                            <select class="form-select">
+                                <option>Finland</option>
+                                <option>Nigeria</option>
+                                <option>Canada</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Postal Code</label>
+                            <input type="text" class="form-control" placeholder="00270">
+                        </div>
+
+                    </div>
+
+                    <button class="btn btn-dark w-100 py-3">
+                        Continue
+                    </button>
+
+                </form>
+
+            </section>
+
+        </div>
+
+    </div>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
